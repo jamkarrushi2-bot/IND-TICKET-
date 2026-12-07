@@ -1,0 +1,6 @@
+{
+  "name": "IND TICKET",
+  "description": "One Platform, Every Ticket — Multilingual all-in-one ticket booking platform and installable PWA for bus, train, flight, movies, cricket, football, concerts, events, water parks, hotels, and holiday packages.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
